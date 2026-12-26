@@ -7,10 +7,10 @@ export default {
         paper: "#F7F7F3",
         ink: "#131512",
         lime: { DEFAULT: "#BFF747", dark: "#9BE815" },
-        moss: "#5B8C5A",
+        moss: "#3F6A44",
       },
       fontFamily: {
-        sans: ["Inter", "system-ui", "sans-serif"],
+        sans: ["Inter Variable", "Inter", "system-ui", "sans-serif"],
         serif: ["Instrument Serif", "Georgia", "serif"],
       },
       boxShadow: {

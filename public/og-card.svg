@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="StreakOS — Daily progress, made visible">
+  <title>StreakOS — Daily progress, made visible</title>
+  <defs>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#131512" flood-opacity="0.12"/>
+    </filter>
+    <linearGradient id="limeFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#BFF747"/>
+      <stop offset="1" stop-color="#9BE815"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Paper background with soft lime glow -->
+  <rect width="1200" height="630" fill="#F7F7F3"/>
+  <circle cx="1080" cy="-60" r="320" fill="#BFF747" opacity="0.20"/>
+  <circle cx="60" cy="640" r="240" fill="#3F6A44" opacity="0.07"/>
+
+  <!-- Decorative heat squares, top right -->
+  <g opacity="0.9">
+    <rect x="892" y="52" width="22" height="22" rx="6" fill="#E1E5D8"/>
+    <rect x="922" y="52" width="22" height="22" rx="6" fill="#9DBE8F"/>
+    <rect x="952" y="52" width="22" height="22" rx="6" fill="#3F6A44"/>
+    <rect x="982" y="52" width="22" height="22" rx="6" fill="#BFF747"/>
+    <rect x="1012" y="52" width="22" height="22" rx="6" fill="#E1E5D8"/>
+    <rect x="1042" y="52" width="22" height="22" rx="6" fill="#6E9A63"/>
+    <rect x="922" y="82" width="22" height="22" rx="6" fill="#BFF747"/>
+    <rect x="952" y="82" width="22" height="22" rx="6" fill="#E1E5D8"/>
+    <rect x="982" y="82" width="22" height="22" rx="6" fill="#9DBE8F"/>
+    <rect x="1012" y="82" width="22" height="22" rx="6" fill="#3F6A44"/>
+    <rect x="1042" y="82" width="22" height="22" rx="6" fill="#BFF747"/>
+  </g>
+
+  <!-- Brand lockup -->
+  <g>
+    <rect x="72" y="56" width="54" height="54" rx="13" fill="#131512"/>
+    <g transform="translate(83.5 66) scale(1.29)">
+      <path fill="#BFF747" d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/>
+    </g>
+    <text x="142" y="93" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="30" font-weight="700" fill="#131512" letter-spacing="-0.5">StreakOS</text>
+  </g>
+
+  <!-- Eyebrow pill -->
+  <g>
+    <rect x="72" y="132" width="238" height="34" rx="17" fill="#FFFFFF" stroke="#DADACE" stroke-width="1.5"/>
+    <circle cx="94" cy="149" r="5" fill="#9BE815"/>
+    <text x="108" y="155" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="13" font-weight="700" fill="#3F6A44" letter-spacing="1.6">LOCAL-FIRST · NO ACCOUNT</text>
+  </g>
+
+  <!-- Headline -->
+  <text x="70" y="268" font-family="'Instrument Serif',Georgia,serif" font-size="96" fill="#131512" letter-spacing="-1">Daily progress,</text>
+  <text x="70" y="366" font-family="'Instrument Serif',Georgia,serif" font-size="96" font-style="italic" fill="#131512" letter-spacing="-1">made visible.</text>
+  <rect x="74" y="384" width="168" height="10" rx="5" fill="url(#limeFade)"/>
+
+  <!-- Subcopy -->
+  <text x="72" y="436" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="26" fill="#454B45">Streaks, a 26-week heatmap, weekly review</text>
+  <text x="72" y="474" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="26" fill="#454B45">and a CV-ready bullet — in your browser.</text>
+
+  <!-- Category pills -->
+  <g font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="17" font-weight="600" fill="#131512">
+    <rect x="72" y="514" width="86" height="38" rx="19" fill="#FFFFFF" stroke="#DADACE" stroke-width="1.5"/>
+    <text x="115" y="539" text-anchor="middle">DSA</text>
+    <rect x="170" y="514" width="118" height="38" rx="19" fill="#FFFFFF" stroke="#DADACE" stroke-width="1.5"/>
+    <text x="229" y="539" text-anchor="middle">Learning</text>
+    <rect x="300" y="514" width="112" height="38" rx="19" fill="#FFFFFF" stroke="#DADACE" stroke-width="1.5"/>
+    <text x="356" y="539" text-anchor="middle">Projects</text>
+    <rect x="424" y="514" width="112" height="38" rx="19" fill="#FFFFFF" stroke="#DADACE" stroke-width="1.5"/>
+    <text x="480" y="539" text-anchor="middle">Reading</text>
+  </g>
+
+  <!-- Week card -->
+  <g filter="url(#cardShadow)">
+    <rect x="800" y="186" width="340" height="316" rx="24" fill="#FFFFFF"/>
+  </g>
+  <rect x="800" y="186" width="340" height="316" rx="24" fill="none" stroke="#E3E3D6" stroke-width="1.5"/>
+  <text x="836" y="230" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="13" font-weight="700" fill="#3F6A44" letter-spacing="2">THIS WEEK</text>
+  <text x="1104" y="234" text-anchor="end" font-family="'Instrument Serif',Georgia,serif" font-size="24" font-style="italic" fill="#131512">15-day streak</text>
+
+  <!-- Bars: baseline y=410 -->
+  <g>
+    <rect x="838" y="366" width="26" height="44" rx="8" fill="#DCE8CF"/>
+    <rect x="875" y="338" width="26" height="72" rx="8" fill="#9DBE8F"/>
+    <rect x="912" y="354" width="26" height="56" rx="8" fill="#6E9A63"/>
+    <rect x="949" y="300" width="26" height="110" rx="8" fill="#3F6A44"/>
+    <rect x="986" y="322" width="26" height="88" rx="8" fill="#9BE815"/>
+    <rect x="1023" y="262" width="26" height="148" rx="8" fill="#BFF747"/>
+    <rect x="1060" y="282" width="26" height="128" rx="8" fill="#BFF747"/>
+    <line x1="832" y1="410" x2="1096" y2="410" stroke="#E3E3D6" stroke-width="2"/>
+  </g>
+  <g font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="14" font-weight="600" fill="#8A9088" text-anchor="middle">
+    <text x="851" y="438">M</text>
+    <text x="888" y="438">T</text>
+    <text x="925" y="438">W</text>
+    <text x="962" y="438">T</text>
+    <text x="999" y="438">F</text>
+    <text x="1036" y="438">S</text>
+    <text x="1073" y="438">S</text>
+  </g>
+  <text x="836" y="472" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="16" fill="#454B45">5 of 7 days logged · 4h 35m focused</text>
+
+  <!-- Footer -->
+  <text x="72" y="596" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="19" font-weight="600" fill="#3F6A44">revantdave21.github.io/streak-os</text>
+  <text x="1128" y="596" text-anchor="end" font-family="'Inter Variable','Inter',Arial,sans-serif" font-size="17" fill="#8A9088">Your log lives in this browser only.</text>
+
+  <!-- Bottom lime edge -->
+  <rect x="0" y="624" width="1200" height="6" fill="url(#limeFade)"/>
+</svg>
